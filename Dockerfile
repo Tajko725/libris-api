@@ -3,7 +3,7 @@
 # Etap 1: buduję JAR i rozpakowuję go na warstwy (zależności zmieniają się rzadziej niż kod).
 # Używam obrazu z gotowym Mavenem i JDK 25, więc build nie pobiera samego Mavena z internetu
 # (wrapper mvnw pobierał go z Maven Central, które potrafi odrzucić żądanie kodem 429).
-FROM maven:3-eclipse-temurin-25 AS builder
+FROM maven:3-eclipse-temurin-27 AS builder
 WORKDIR /builder
 
 COPY pom.xml ./
