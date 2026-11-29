@@ -36,7 +36,7 @@ jobs:
       # Z tagu v1.0.0 powstają tagi obrazu 1.0.0 i 1.0, a tag latest dostaje najnowsze wydanie.
       - name: Wyznaczam tagi i etykiety obrazu
         id: meta
-        uses: docker/metadata-action@v5
+        uses: docker/metadata-action@v6
         with:
           images: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}
           tags: |
